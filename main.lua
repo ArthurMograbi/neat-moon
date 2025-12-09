@@ -3,7 +3,7 @@ local bloco = {w = 60, h = 60, velocidade = 10, gravidade = 1.5, y = 0, dist = {
 local chao = {w = 0, h = 0, y0 = 0, x0 = 0, x = 0, y = 0}
 local obstaculos = {}
 local nPulos = 0
-local t = 2
+local t = 3
 local game = true
 local pontos = 0
 local tPontos = 0.5
